@@ -77,8 +77,8 @@ stages:
       size: 161
     - path: calkit.sty
       hash: md5
-      md5: 0869a4a8c673563d0688afd07ce502ea
-      size: 11239
+      md5: 10ffef22e49fe27299faf1b4b7fe4b13
+      size: 12674
     - path: figures/ln_k.png
       hash: md5
       md5: 7ce87692936d1bbc77869b68af4fb128
@@ -89,8 +89,8 @@ stages:
       size: 97080
     - path: main.tex
       hash: md5
-      md5: 6768bffe9e01fa6ccf6dc2b228b6f1fc
-      size: 7240
+      md5: ef5bf4bf571ffcebcd86f4d0ab50aaaa
+      size: 7258
     - path: sample.bib
       hash: md5
       md5: 0810be99547e6f3295f454437e22fee4
@@ -98,8 +98,8 @@ stages:
     outs:
     - path: main.pdf
       hash: md5
-      md5: ef9e41e5fc8e75128fadd6d7918692bc
-      size: 283770
+      md5: 227167bab7ef9b6f5b7987c01df14351
+      size: 284084
   plot-raw-data-scatter:
     cmd: calkit xenv -n py --no-check -- python scripts/plot_raw_data_scatter.py
     deps:
