@@ -50,6 +50,14 @@ pipeline:
         - frog.jpg
         - sample.bib
         - calkit.sty
+    plot-raw-data-scatter:
+      kind: python-script
+      environment: py
+      inputs:
+        - data/raw.csv
+      outputs:
+        - figures/raw-data-scatter.png
+      script_path: scripts/plot_raw_data_scatter.py
 figures:
   - path: figures/raw.png
     title: Raw
@@ -61,3 +69,13 @@ git_repo_url: https://github.com/petebachant/test-11
 owner: petebachant
 name: test-11
 hub: localhost
+publications:
+  - path: main.pdf
+    title: Your Paper yo dude this is fast
+    description:
+    kind:
+    stage:
+      main
+overleaf_sync:
+  .:
+    url: https://www.overleaf.com/project/6b0e24a99a74b7068118b567
