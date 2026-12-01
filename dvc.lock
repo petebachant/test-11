@@ -100,3 +100,23 @@ stages:
       hash: md5
       md5: ef9e41e5fc8e75128fadd6d7918692bc
       size: 283770
+  plot-raw-data-scatter:
+    cmd: calkit xenv -n py --no-check -- python scripts/plot_raw_data_scatter.py
+    deps:
+    - path: data/raw.csv
+      hash: md5
+      md5: f40381f537f7c1b7a48b35fd2172913b
+      size: 16
+    - path: scripts/plot_raw_data_scatter.py
+      hash: md5
+      md5: bbfec0b22a3d85e7aee7d01e0a89d5f9
+      size: 267
+    - path: uv.lock
+      hash: md5
+      md5: faefb35845102252262d74f17d887367
+      size: 211681
+    outs:
+    - path: figures/raw-data-scatter.png
+      hash: md5
+      md5: ed6c697f22e0493f6011652f260a4551
+      size: 16174

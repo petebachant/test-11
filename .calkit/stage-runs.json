@@ -55,5 +55,24 @@
       "cpu_count": 10,
       "memory_gb": 64.0
     }
+  },
+  "plot-raw-data-scatter": {
+    "start_time": "2026-12-01T01:03:37.064000",
+    "end_time": "2026-12-01T01:03:38.843000",
+    "environment": "py",
+    "git_rev": "2207a54097dee779e41ae0637967a592b7bf2cea",
+    "git_dirty": true,
+    "dvc_lock_hash": "sha256:bb68bf3fec767d29dc096081415b9cb672e510720fdda93549ceda78116a15f9",
+    "calkit_version": "0.54.1.dev48+g2348d0c28",
+    "calkit_git_rev": "99e434cad89776893098396a55e54308907ea8f8",
+    "system": {
+      "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
+      "os": "Darwin",
+      "os_version": "27.2.0",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 10,
+      "memory_gb": 64.0
+    }
   }
 }

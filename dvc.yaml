@@ -47,3 +47,13 @@ stages:
       - main.pdf
     desc: Automatically generated from the 'main' stage in calkit.yaml. Changes
       made here will be overwritten.
+  plot-raw-data-scatter:
+    cmd: calkit xenv -n py --no-check -- python scripts/plot_raw_data_scatter.py
+    deps:
+      - scripts/plot_raw_data_scatter.py
+      - data/raw.csv
+      - uv.lock
+    outs:
+      - figures/raw-data-scatter.png
+    desc: Automatically generated from the 'plot-raw-data-scatter' stage in
+      calkit.yaml. Changes made here will be overwritten.
