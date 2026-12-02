@@ -18,8 +18,8 @@ stages:
     outs:
     - path: figures/raw.png
       hash: md5
-      md5: 47974fe8a85e2b0730e79b7315e7daf8
-      size: 15767
+      md5: 27ba01a2f17ec5907006d4c5699a899c
+      size: 14049
   fade:
     cmd: calkit nb execute --environment py --no-check --to html --output 
       "kind=figure,cell_id=plot,variable_name=fig,output_path=figures/absorbance.pdf"
@@ -42,12 +42,12 @@ stages:
     outs:
     - path: .calkit/notebooks/executed/notebooks/fade.ipynb
       hash: md5
-      md5: 411d68221514200bada2008a8c14dc31
-      size: 77405
+      md5: e84802ed7c9f6a2dd55e7ab53a4b6ad1
+      size: 72226
     - path: .calkit/notebooks/html/notebooks/fade.html
       hash: md5
-      md5: 865796069e0e6b63f44be7804b2ef87f
-      size: 359892
+      md5: 3f777dbd7572e9ce631f36e6f4e628f4
+      size: 354713
     - path: .calkit/notebooks/outputs/notebooks/fade.ipynb/values.json
       hash: md5
       md5: 2161b44665751eafcd2eafb3d2a13797
@@ -58,8 +58,8 @@ stages:
       size: 15892
     - path: figures/ln_k.png
       hash: md5
-      md5: f3f4a73b707c136af349315ecc9ed7a8
-      size: 16419
+      md5: 7ce87692936d1bbc77869b68af4fb128
+      size: 15018
   main:
     cmd: calkit latex build -e latex --no-check main.tex
     deps:
@@ -81,12 +81,12 @@ stages:
       size: 12674
     - path: figures/ln_k.png
       hash: md5
-      md5: f3f4a73b707c136af349315ecc9ed7a8
-      size: 16419
+      md5: 7ce87692936d1bbc77869b68af4fb128
+      size: 15018
     - path: figures/raw-data-scatter.png
       hash: md5
-      md5: 86febc8b3e96fd6d2c28c37dbafa0fbf
-      size: 17958
+      md5: ed6c697f22e0493f6011652f260a4551
+      size: 16174
     - path: frog.jpg
       hash: md5
       md5: 665777aa6c7c48794db02f5d69ccc24a
@@ -102,8 +102,8 @@ stages:
     outs:
     - path: main.pdf
       hash: md5
-      md5: 2ee1470a3b19f3b45d5b1d580a8a4f00
-      size: 297174
+      md5: 8b63a350bb1bd27f914b4cb5fbedec52
+      size: 297311
   plot-raw-data-scatter:
     cmd: calkit xenv -n py --no-check -- python scripts/plot_raw_data_scatter.py
     deps:
@@ -122,5 +122,5 @@ stages:
     outs:
     - path: figures/raw-data-scatter.png
       hash: md5
-      md5: 86febc8b3e96fd6d2c28c37dbafa0fbf
-      size: 17958
+      md5: ed6c697f22e0493f6011652f260a4551
+      size: 16174
